@@ -1,0 +1,3 @@
+month,total_events,cart_sessions,users_with_cart,converted_after_cart,no_purchase_after_cart,ambiguous_order,post_cart_conversion_pct,raw_purchase_events,exact_deduplicated_purchase_lines,remove_events_month,remove_sessions_month,remove_events_in_cart_sessions,remove_sessions_in_cart_cohort,sessions_with_multiple_user_ids,cart_sessions_with_purchase_but_not_after_cart
+2019-10,42448764,573097,337117,290229,282868,0,50.64,742849,742773,0,0,0,0,5,1632
+2019-11,67501979,1743342,826315,647319,1096023,0,37.13,916939,916930,0,0,0,0,29,1044

@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Dados brutos e artefatos grandes do projeto de análise UX
+step-0-building-analysis-data/data-exported-from-kaggle/
+step-0-building-analysis-data/behavioral_ux_outputs/*.duckdb*
+step-0-building-analysis-data/behavioral_ux_outputs/*.parquet
+step-0-building-analysis-data/behavioral_ux_outputs/duckdb_temp*/
+step-0-building-analysis-data/behavioral_ux_oct_nov_outputs/*.duckdb*
+step-0-building-analysis-data/behavioral_ux_oct_nov_outputs/*.parquet
+step-0-building-analysis-data/behavioral_ux_oct_nov_outputs/duckdb_temp*/

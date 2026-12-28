@@ -43,3 +43,5 @@ Os notebooks criam bancos DuckDB, arquivos Parquet e tabelas de apoio nas pastas
 - Diferenças mensais podem refletir sazonalidade, campanhas ou mudança na cobertura de eventos; a comparação isolada não estabelece causalidade.
 
 Mais detalhes sobre regras e escopo estão em `step-0-building-analysis-data/behavioral_ux_outputs/scope_limitations.md` e no relatório de auditoria de outubro.
+
+O dicionário de dados das duas tabelas Parquet está em [`datasets/DATA_DICTIONARY.md`](datasets/DATA_DICTIONARY.md).
